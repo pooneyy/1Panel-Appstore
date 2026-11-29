@@ -20,7 +20,7 @@
 
 ### New This Week
 
-<table border="0" cellpadding="10" cellspacing="0"><tr><td width="33%" valign="top" align="center"><a href="https://github.com/pooneyy/1Panel-Appstore/tree/localApps/apps/magpie"><img src="https://raw.githubusercontent.com/pooneyy/1Panel-Appstore/refs/heads/localApps/apps/magpie/logo.png" alt="magpie" width="64" height="64"><br><strong>magpie</strong></a><br>A unified AI gateway that manages models and providers for all your agents in one place.</td></tr></table>
+<table border="0" cellpadding="10" cellspacing="0"><tr><td width="33%" valign="top" align="center"><a href="https://github.com/pooneyy/1Panel-Appstore/tree/localApps/apps/crawl4ai"><img src="https://raw.githubusercontent.com/pooneyy/1Panel-Appstore/refs/heads/localApps/apps/crawl4ai/logo.png" alt="Crawl4AI" width="64" height="64"><br><strong>Crawl4AI</strong></a><br>Open-source, LLM-friendly web crawler and scraper that turns web pages into clean Markdown and structured data for AI agents.</td></tr></table>
 
 <!-- ### Coming Soon -->
 
