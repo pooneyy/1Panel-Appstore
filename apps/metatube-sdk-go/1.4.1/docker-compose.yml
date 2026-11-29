@@ -1,6 +1,6 @@
 services:
   metatube-sdk-go:
-    image: "ghcr.io/metatube-community/metatube-server:1.4.0"
+    image: "ghcr.io/metatube-community/metatube-server:1.4.1"
     container_name: ${CONTAINER_NAME}
     restart: always
     networks:
