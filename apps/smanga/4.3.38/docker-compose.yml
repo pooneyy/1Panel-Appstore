@@ -4,7 +4,7 @@ networks:
 
 services:
   smanga:
-    image: lkw199711/smanga-nodejs:4.3.38
+    image: lkw199711/smanga-nodejs:4.3.39
     container_name: ${CONTAINER_NAME}
     labels:
       createdBy: "Apps"
