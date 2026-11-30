@@ -7,6 +7,7 @@ additionalProperties:
   key: crawl4ai
   name: Crawl4AI
   tags:
+    - AI
     - Tool
   shortDescZh: "开源、LLM 友好的网页爬虫与抓取工具，输出干净的 Markdown 与结构化数据"
   shortDescEn: "Open-source, LLM-friendly web crawler producing clean Markdown and structured data"
