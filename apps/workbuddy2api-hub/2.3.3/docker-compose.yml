@@ -1,6 +1,6 @@
 services:
   wb-proxy:
-    image: ghcr.io/niyouqianma/workbuddy2api-hub:v2.3.3
+    image: ghcr.io/niyouqianma/workbuddy2api-hub:v2.3.5
     ports:
       - ${PANEL_APP_PORT_HTTP}:8788
     environment:
