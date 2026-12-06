@@ -1,6 +1,6 @@
 services:
   dashboard:
-    image: ghcr.io/nezhahq/nezha:v2.9.0
+    image: ghcr.io/nezhahq/nezha:v2.10.0
     container_name: nezha-dashboard
     restart: always
     volumes:
