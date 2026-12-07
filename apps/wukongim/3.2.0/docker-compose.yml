@@ -1,7 +1,7 @@
 services:
   wukongim:
     container_name: ${CONTAINER_NAME}
-    image: "wukongim/wukongim:3.1.0"
+    image: "wukongim/wukongim:3.2.0"
     restart: always
     ports:
       - "${PANEL_APP_PORT_WK_API}:5001"
