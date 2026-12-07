@@ -15,11 +15,23 @@
   "rebaseWhen": "never",
   "prConcurrentLimit":0,
   "prHourlyLimit": 0,
+  "customDatasources": {
+    "magpie-daily": {
+      "defaultRegistryUrlTemplate": "https://usemagpie.ai/api/latest?channel=daily",
+      "transformTemplates": ["{'releases': [{'version': version}]}"]
+    }
+  },
   "packageRules": [
     {
       "matchUpdateTypes": ["major", "pin", "pinDigest", "digest", "lockFileMaintenance", "rollback", "bump", "replacement"],
       "matchManagers": ["!github-actions"],
       "addLabels": ["{{ updateType }}"]
+    },
+    {
+      "matchFileNames": ["apps/magpie/*/docker-compose.yml"],
+      "matchPackageNames": ["ghcr.io/yetone/magpie"],
+      "overrideDatasource": "custom.magpie-daily",
+      "versioning": "semver"
     },
     {
       "matchBaseBranches": ["localApps"],
