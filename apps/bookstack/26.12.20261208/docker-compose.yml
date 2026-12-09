@@ -4,7 +4,7 @@ networks:
 
 services:
   bookstack:
-    image: linuxserver/bookstack:25.12.20251224
+    image: linuxserver/bookstack:26.12.20261208
     container_name: ${CONTAINER_NAME}
     labels:
       createdBy: "Apps"
