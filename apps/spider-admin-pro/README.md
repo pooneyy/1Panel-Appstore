@@ -298,7 +298,7 @@ $ gunicorn 'spider_admin_pro.main:app'
 $ gunicorn --bind '0.0.0.0:8000' 'spider_admin_pro.main:app'
 ```
 
-更多设置，可参考[gunicorn](https://docs.gunicorn.org/en/stable/index.html)
+更多设置，可参考[gunicorn](https://gunicorn.org/)
 
 4、提示缺少libfile
 
