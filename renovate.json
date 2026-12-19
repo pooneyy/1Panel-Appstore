@@ -47,7 +47,6 @@
     {
       "matchPackageNames": [
         "*.aliyuncs.com/**",
-        "*.gitlab.cn/**",
         "*.myhuaweicloud.com/**",
         "*.tencentyun.com/**"
         ],
