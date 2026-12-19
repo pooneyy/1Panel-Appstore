@@ -18,9 +18,7 @@
 
 ***
 
-### New This Week
-
-<table border="0" cellpadding="10" cellspacing="0"><tr><td width="33%" valign="top" align="center"><a href="https://github.com/pooneyy/1Panel-Appstore/tree/localApps/apps/crawl4ai"><img src="https://raw.githubusercontent.com/pooneyy/1Panel-Appstore/refs/heads/localApps/apps/crawl4ai/logo.png" alt="Crawl4AI" width="64" height="64"><br><strong>Crawl4AI</strong></a><br>Open-source, LLM-friendly web crawler and scraper that turns web pages into clean Markdown and structured data for AI agents.</td></tr></table>
+<!-- ### New This Week -->
 
 <!-- ### Coming Soon -->
 
