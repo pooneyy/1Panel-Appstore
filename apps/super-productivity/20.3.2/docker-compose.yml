@@ -4,7 +4,7 @@ networks:
 
 services:
   super-productivity:
-    image: johannesjo/super-productivity:v20.3.2
+    image: johannesjo/super-productivity:v20.4.0
     container_name: ${CONTAINER_NAME}
     labels:
       createdBy: "Apps"
