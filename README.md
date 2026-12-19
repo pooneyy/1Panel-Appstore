@@ -17,9 +17,7 @@
 
 ***
 
-### 本周上新
-
-<table border="0" cellpadding="10" cellspacing="0"><tr><td width="33%" valign="top" align="center"><a href="https://github.com/pooneyy/1Panel-Appstore/tree/localApps/apps/crawl4ai"><img src="https://raw.githubusercontent.com/pooneyy/1Panel-Appstore/refs/heads/localApps/apps/crawl4ai/logo.png" alt="Crawl4AI" width="64" height="64"><br><strong>Crawl4AI</strong></a><br>开源、LLM 友好的网页爬虫与抓取工具，可将网页转换为干净的 Markdown 和结构化数据，供 AI 智能体使用。</td></tr></table>
+<!-- ### 本周上新 -->
 
 <!-- ### 即将推出 -->
 
