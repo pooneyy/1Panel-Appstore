@@ -1,0 +1,71 @@
+services:
+  roomusic:
+    image: qlqqs/roomusic:0.8.37
+    container_name: "${CONTAINER_NAME}"
+    restart: always
+    user: "0:0"
+    networks:
+      - 1panel-network
+    ports:
+      - "${PANEL_APP_PORT_HTTP}:38988"
+    environment:
+      ROOMUSIC_ENV: production
+      ROOMUSIC_HTTP_ADDR: "0.0.0.0:38988"
+      ROOMUSIC_LAN_URL: "${ROOMUSIC_LAN_URL:-}"
+      ROOMUSIC_INSIGHTS_DISABLED: "${ROOMUSIC_INSIGHTS_DISABLED:-false}"
+      ROOMUSIC_DB_PASSWORD_FILE: /run/secrets/postgres_password
+      ROOMUSIC_DEPLOY_DIR: /deploy
+      ROOMUSIC_DATA_DIR: /data
+      ROOMUSIC_BACKUP_DIR: /backups
+      ROOMUSIC_FPCALC_PATH: /usr/local/bin/fpcalc
+      ROOMUSIC_FFMPEG_PATH: /usr/local/bin/ffmpeg
+      ROOMUSIC_SCAN_WORKERS: "4"
+      ROOMUSIC_SONIC_ANALYSIS: "on"
+      ROOMUSIC_PG_SHARED_BUFFERS: 512MB
+      ROOMUSIC_PG_WORK_MEM: 16MB
+      ROOMUSIC_PG_MAINTENANCE_WORK_MEM: 256MB
+      ROOMUSIC_PG_MAX_WAL_SIZE: 2GB
+      ROOMUSIC_BACKUP_HOUR: "3"
+      ROOMUSIC_BACKUP_KEEP_DAYS: "14"
+      ROOMUSIC_MEDIA_CACHE_MAX_MIB: "10240"
+      ROOMUSIC_UPDATE_CHECK_DISABLED: "false"
+      ROOMUSIC_INSIGHTS_URL: ""
+      ROOMUSIC_SOURCE_URL: ""
+      ROOMUSIC_ALLOWED_ORIGINS: ""
+      ROOMUSIC_AUDIO_ANALYSIS_WORKERS: "1"
+    volumes:
+      - .:/deploy:ro
+      - "${ROOMUSIC_MUSIC_DIR}:/music"
+      - ./data:/data
+      - ./postgres:/var/lib/postgresql
+      - ./secrets:/run/secrets
+      - ./backups:/backups
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q -O /dev/null \"http://127.0.0.1:38988/readyz\""]
+    read_only: true
+    tmpfs:
+      - /tmp:size=64m,mode=1777
+    cap_drop:
+      - ALL
+    cap_add:
+      - CHOWN
+      - DAC_OVERRIDE
+      - FOWNER
+      - SETUID
+      - SETGID
+      - KILL
+      - NET_BIND_SERVICE
+    security_opt:
+      - no-new-privileges:true
+    shm_size: 256mb
+    stop_grace_period: 60s
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "5"
+    labels:
+      createdBy: Apps
+networks:
+  1panel-network:
+    external: true

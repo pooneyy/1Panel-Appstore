@@ -1,0 +1,76 @@
+additionalProperties:
+  formFields:
+    - default: 38988
+      envKey: PANEL_APP_PORT_HTTP
+      labelEn: "Web UI Port"
+      labelZh: "Web UI 端口"
+      label:
+        en: "Web UI Port"
+        es-es: "Puerto web"
+        ja: "Web UIポート"
+        ms: "Port Web UI"
+        pt-br: "Porta da Web UI"
+        ru: "Порт веб-интерфейса"
+        ko: "웹 UI 포트"
+        zh-Hant: "Web UI 埠"
+        zh: "Web UI 端口"
+        tr: "Web UI Bağlantı Noktası"
+      required: true
+      rule: paramPort
+      type: number
+    - envKey: ROOMUSIC_MUSIC_DIR
+      labelEn: "Music Directory (host absolute path)"
+      labelZh: "音乐目录（宿主机绝对路径）"
+      label:
+        en: "Music Directory (host absolute path)"
+        es-es: "Directorio de música (ruta absoluta del host)"
+        ja: "音楽ディレクトリ (ホストの絶対パス)"
+        ms: "Direktori muzik (laluan mutlak hos)"
+        pt-br: "Diretório de música (caminho absoluto do host)"
+        ru: "Каталог музыки (абсолютный путь на хосте)"
+        ko: "음악 디렉터리 (호스트 절대 경로)"
+        zh-Hant: "音樂目錄 (宿主機絕對路徑)"
+        zh: "音乐目录（宿主机绝对路径）"
+        tr: "Müzik dizini (mutlak ana bilgisayar yolu)"
+      default: "./music"
+      required: true
+      type: text
+    - envKey: ROOMUSIC_LAN_URL
+      labelEn: "LAN Access URL"
+      labelZh: "局域网访问地址"
+      label:
+        en: "LAN Access URL"
+        es-es: "URL de acceso LAN"
+        ja: "LAN アクセス URL"
+        ms: "URL Akses LAN"
+        pt-br: "URL de acesso LAN"
+        ru: "URL доступа по локальной сети"
+        ko: "LAN 액세스 URL"
+        zh-Hant: "區域網路存取網址"
+        zh: "局域网访问地址"
+        tr: "LAN erişim URL'si"
+      default: ""
+      required: false
+      type: text
+    - envKey: ROOMUSIC_INSIGHTS_DISABLED
+      labelEn: "Disable Anonymous Usage Statistics"
+      labelZh: "关闭匿名使用统计"
+      label:
+        en: "Disable Anonymous Usage Statistics"
+        es-es: "Desactivar estadísticas de uso anónimas"
+        ja: "匿名利用統計を無効にする"
+        ms: "Lumpatkan statistik penggunaan tanpa nama"
+        pt-br: "Desativar estatísticas de uso anônimas"
+        ru: "Отключить анонимную статистику использования"
+        ko: "익명 사용 통계 비활성화"
+        zh-Hant: "停用匿名使用統計"
+        zh: "关闭匿名使用统计"
+        tr: "Anonim kullanım istatistiklerini devre dışı bırak"
+      default: "false"
+      required: false
+      type: select
+      values:
+        - label: "False (Default)"
+          value: "false"
+        - label: "True"
+          value: "true"

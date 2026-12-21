@@ -1,0 +1,33 @@
+name: ROOMusic
+tags:
+  - 多媒体
+title: ROOMusic
+description: "你的私人 AI 音乐管家与串流服务"
+additionalProperties:
+  key: roomusic
+  name: ROOMusic
+  tags:
+    - AI
+    - Media
+  shortDescZh: "你的私人 AI 音乐管家与串流服务"
+  shortDescEn: "Your private AI music steward and streaming server"
+  description:
+    en: "Your private AI music steward and streaming server"
+    es-es: "Tu administrador musical privado con IA y servidor de transmisión"
+    ja: "プライベート AI 音楽執事とストリーミングサーバー"
+    ms: "Pengurus muzik AI peribadi anda dan pelayan penstriman"
+    pt-br: "Seu administrador de música privado com IA e servidor de streaming"
+    ru: "Ваш личный ИИ-помощник по музыке и сервер потоковой передачи"
+    ko: "나만의 비공개 AI 음악 관리자 및 스트리밍 서버"
+    zh-Hant: "你的私人 AI 音樂管家與串流服務"
+    zh: "你的私人 AI 音乐管家与串流服务"
+    tr: "Özel AI müzik yöneticiniz ve akış sunucunuz"
+  type: website
+  crossVersionUpdate: true
+  limit: 0
+  architectures:
+    - amd64
+    - arm64
+  website: https://github.com/qlqqs/ROOMusic
+  github: https://github.com/qlqqs/ROOMusic
+  document: https://github.com/qlqqs/ROOMusic/blob/main/deploy/production/README.md
