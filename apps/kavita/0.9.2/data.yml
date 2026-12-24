@@ -1,23 +1,20 @@
 additionalProperties:
   formFields:
-    - default: "./data"
-      edit: true
-      envKey: KAVITA_ROOT_PATH
-      labelZh: 数据持久化路径
-      labelEn: Data persistence path
-      label:
-        en: Data persistence path
-        zh: 数据持久化路径
-      required: true
-      type: text
     - default: 5000
-      edit: true
       envKey: PANEL_APP_PORT_HTTP
-      labelZh: WebUI 端口
-      labelEn: WebUI port
+      labelEn: "Web UI Port"
+      labelZh: "Web UI 端口"
       label:
-        en: WebUI port
-        zh: WebUI 端口
+        en: "Web UI Port"
+        es-es: "Puerto web"
+        ja: "Web UIポート"
+        ms: "Port Web UI"
+        pt-br: "Porta da Web UI"
+        ru: "Порт веб-интерфейса"
+        ko: "웹 UI 포트"
+        zh-Hant: "Web UI 埠"
+        zh: "Web UI 端口"
+        tr: "Web UI Bağlantı Noktası"
       required: true
       rule: paramPort
       type: number
