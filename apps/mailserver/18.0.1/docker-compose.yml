@@ -4,7 +4,7 @@ networks:
 
 services:
   mailserver:
-    image: mailserver/docker-mailserver:17.0.0
+    image: mailserver/docker-mailserver:18.0.1
     container_name: ${CONTAINER_NAME}
     labels:
       createdBy: "Apps"
