@@ -1,0 +1,195 @@
+additionalProperties:
+  formFields:
+    - default: 3000
+      envKey: PANEL_APP_PORT_HTTP
+      labelEn: "Web UI Port"
+      labelZh: "Web UI 端口"
+      label:
+        en: "Web UI Port"
+        es-es: "Puerto web"
+        ja: "Web UIポート"
+        ms: "Port Web UI"
+        pt-br: "Porta da Web UI"
+        ru: "Порт веб-интерфейса"
+        ko: "웹 UI 포트"
+        zh-Hant: "Web UI 埠"
+        zh: "Web UI 端口"
+        tr: "Web UI Bağlantı Noktası"
+      required: true
+      rule: paramPort
+      type: number
+    - default: ""
+      envKey: PANEL_DB_HOST
+      key: postgresql
+      labelEn: "PostgreSQL Database Service"
+      labelZh: "PostgreSQL 数据库服务"
+      required: true
+      type: service
+      label:
+        en: "PostgreSQL Database Service"
+        es-es: "Servicio de base de datos PostgreSQL"
+        fa: "سرویس پایگاه داده PostgreSQL"
+        ja: "PostgreSQLデータベースサービス"
+        ms: "Perkhidmatan Pangkalan Data PostgreSQL"
+        pt-br: "Serviço de Banco de Dados PostgreSQL"
+        ru: "Сервис базы данных PostgreSQL"
+        ko: "PostgreSQL 데이터베이스 서비스"
+        zh-Hant: "PostgreSQL 数据库服务"
+        zh: "PostgreSQL 数据库服务"
+        tr: "PostgreSQL Veritabanı Hizmeti"
+    - default: multica
+      envKey: PANEL_DB_NAME
+      labelEn: "Database Name"
+      labelZh: "数据库名称"
+      label:
+        en: "Database Name"
+        es-es: "Nombre de la base de datos"
+        ja: "データベース名"
+        ms: "Nama Pangkalan Data"
+        pt-br: "Nome do Banco de Dados"
+        ru: "Имя базы данных"
+        ko: "데이터베이스 이름"
+        zh-Hant: "資料庫名稱"
+        zh: "数据库名称"
+        tr: "Veritabanı Adı"
+      required: true
+      type: text
+    - default: multica
+      envKey: PANEL_DB_USER
+      labelEn: "Database Username"
+      labelZh: "数据库用户名"
+      label:
+        en: "Database Username"
+        es-es: "Usuario de la base de datos"
+        ja: "データベースユーザー名"
+        ms: "Nama Pengguna Pangkalan Data"
+        pt-br: "Usuário do Banco de Dados"
+        ru: "Пользователь базы данных"
+        ko: "데이터베이스 사용자 이름"
+        zh-Hant: "資料庫使用者名稱"
+        zh: "数据库用户名"
+        tr: "Veritabanı Kullanıcı Adı"
+      required: true
+      type: text
+    - default: ""
+      envKey: PANEL_DB_USER_PASSWORD
+      labelEn: Password
+      labelZh: "密码"
+      label:
+        en: Password
+        es-es: "Contraseña"
+        ja: "パスワード"
+        ms: "Kata laluan"
+        pt-br: Senha
+        ru: "Пароль"
+        ko: "비밀번호"
+        zh-Hant: "密碼"
+        zh: "密码"
+        tr: Parola
+      random: true
+      required: true
+      type: password
+    - default: ""
+      envKey: JWT_SECRET
+      labelEn: "JWT Secret"
+      labelZh: "JWT 密钥"
+      label:
+        en: "JWT Secret"
+        es-es: "Secreto JWT"
+        ja: "JWT シークレット"
+        ms: "Rahsia JWT"
+        pt-br: "Segredo JWT"
+        ru: "Секрет JWT"
+        ko: "JWT 비밀키"
+        zh-Hant: "JWT 密鑰"
+        zh: "JWT 密钥"
+        tr: "JWT Gizli Anahtarı"
+      random: true
+      required: true
+      type: password
+    - default: ""
+      envKey: MULTICA_VCS_SECRET_KEY
+      labelEn: "VCS Encryption Key"
+      labelZh: "VCS 加密密钥"
+      label:
+        en: "VCS Encryption Key"
+        es-es: "Clave de cifrado de VCS"
+        ja: "VCS 暗号化キー"
+        ms: "Kunci Penyulitan VCS"
+        pt-br: "Chave de Criptografia VCS"
+        ru: "Ключ шифрования VCS"
+        ko: "VCS 암호화 키"
+        zh-Hant: "VCS 加密金鑰"
+        zh: "VCS 加密密钥"
+        tr: "VCS Şifreleme Anahtarı"
+      random: true
+      required: true
+      type: password
+    - default: http://localhost:3000
+      envKey: FRONTEND_ORIGIN
+      labelEn: "Frontend Origin"
+      labelZh: "前端访问地址"
+      label:
+        en: "Frontend Origin"
+        es-es: "Origen del frontend"
+        ja: "フロントエンドのオリジン"
+        ms: "Asal Frontend"
+        pt-br: "Origem do Frontend"
+        ru: "Источник интерфейса"
+        ko: "프런트엔드 오리진"
+        zh-Hant: "前端存取位址"
+        zh: "前端访问地址"
+        tr: "Ön Yüze Kaynak"
+      required: true
+      type: text
+    - default: http://localhost:3000
+      envKey: MULTICA_APP_URL
+      labelEn: "App URL"
+      labelZh: "应用访问地址"
+      label:
+        en: "App URL"
+        es-es: "URL de la aplicación"
+        ja: "アプリの URL"
+        ms: "URL Aplikasi"
+        pt-br: "URL do Aplicativo"
+        ru: "URL приложения"
+        ko: "앱 URL"
+        zh-Hant: "應用存取位址"
+        zh: "应用访问地址"
+        tr: "Uygulama URL'si"
+      required: true
+      type: text
+    - default: ""
+      envKey: MULTICA_PUBLIC_URL
+      labelEn: "Public API URL"
+      labelZh: "公网 API 地址"
+      label:
+        en: "Public API URL"
+        es-es: "URL pública de la API"
+        ja: "公開 API URL"
+        ms: "URL API Awam"
+        pt-br: "URL Pública da API"
+        ru: "Публичный URL API"
+        ko: "공개 API URL"
+        zh-Hant: "公開 API 位址"
+        zh: "公网 API 地址"
+        tr: "Genel API URL'si"
+      required: false
+      type: text
+    - default: ""
+      envKey: MULTICA_DAEMON_SERVER_URL
+      labelEn: "Daemon Server URL"
+      labelZh: "守护进程服务器地址"
+      label:
+        en: "Daemon Server URL"
+        es-es: "URL del servidor del daemon"
+        ja: "デーモンサーバー URL"
+        ms: "URL Pelayan Daemon"
+        pt-br: "URL do Servidor do Daemon"
+        ru: "URL сервера демона"
+        ko: "데몬 서버 URL"
+        zh-Hant: "守護程式伺服器位址"
+        zh: "守护进程服务器地址"
+        tr: "Daemon Sunucu URL'si"
+      required: false
+      type: text
