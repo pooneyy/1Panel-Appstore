@@ -1,0 +1,41 @@
+additionalProperties:
+  formFields:
+    - default: 6767
+      envKey: PANEL_APP_PORT_HTTP
+      labelEn: "Web UI Port"
+      labelZh: "Web UI 端口"
+      label:
+        en: "Web UI Port"
+        es-es: "Puerto web"
+        ja: "Web UIポート"
+        ms: "Port Web UI"
+        pt-br: "Porta da Web UI"
+        ru: "Порт веб-интерфейса"
+        ko: "웹 UI 포트"
+        zh-Hant: "Web UI 埠"
+        zh: "Web UI 端口"
+        tr: "Web UI Bağlantı Noktası"
+      edit: true
+      required: true
+      rule: paramPort
+      type: number
+    - default: paseo_pass
+      envKey: PASEO_PASSWORD
+      labelEn: Password
+      labelZh: "密码"
+      label:
+        en: Password
+        es-es: "Contraseña"
+        ja: "パスワード"
+        ms: "Kata laluan"
+        pt-br: Senha
+        ru: "Пароль"
+        ko: "비밀번호"
+        zh-Hant: "密碼"
+        zh: "密码"
+        tr: Parola
+      edit: true
+      random: true
+      required: true
+      rule: paramComplexity
+      type: password
