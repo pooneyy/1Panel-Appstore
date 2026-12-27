@@ -1,6 +1,6 @@
 services:
   uuwaf:
-    image: "uusec/nanqiang:v6.8.0"
+    image: uusec/waf:7.3.1
     ulimits:
       nproc: 65535
       nofile:
