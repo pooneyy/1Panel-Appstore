@@ -1,6 +1,6 @@
 services:
   frontend:
-    image: ghcr.io/multica-ai/multica-web:v0.17.3
+    image: ghcr.io/multica-ai/multica-web:v0.18.0
     container_name: ${CONTAINER_NAME}
     restart: always
     networks:
