@@ -119,6 +119,10 @@
       "groupName": "GitLab"
     },
     {
+      "matchPackageNames": ["ghcr.io/multica-ai/multica**"],
+      "groupName": "multica"
+    },
+    {
       "matchPackageNames": ["ghcr.io/pooneyy/php", "php"],
       "matchCurrentVersion": "/^(7.4[^\\s]*)/",
       "allowedVersions": "/^(7.4[^\\s]*)/"
