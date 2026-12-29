@@ -8,7 +8,10 @@ services:
     ports:
       - ${PANEL_APP_PORT_HTTP}:6767
     environment:
-      PASEO_PASSWORD: ${PASEO_PASSWORD}
+      PASEO_HOSTNAMES: ${PASEO_HOSTNAMES}
+      PASEO_PASSWORD: "${PASEO_PASSWORD:?PASEO_PASSWORD is required}"
+      PASEO_TRUSTED_PROXIES: ${PASEO_TRUSTED_PROXIES}
+      PATH: /home/paseo/.npm/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
     volumes:
       - ./data/paseo-home:/home/paseo
       - ./data/workspace:/workspace
