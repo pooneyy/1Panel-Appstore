@@ -1,0 +1,39 @@
+additionalProperties:
+  formFields:
+    - default: 22330
+      edit: true
+      envKey: PANEL_APP_PORT_HTTP
+      labelEn: "Web UI Port"
+      labelZh: "Web UI 端口"
+      label:
+        en: "Web UI Port"
+        es-es: "Puerto web"
+        ja: "Web UIポート"
+        ms: "Port Web UI"
+        pt-br: "Porta da Web UI"
+        ru: "Порт веб-интерфейса"
+        ko: "웹 UI 포트"
+        zh-Hant: "Web UI 埠"
+        zh: "Web UI 端口"
+        tr: "Web UI Bağlantı Noktası"
+      required: true
+      rule: paramPort
+      type: number
+    - default: "0 0 15 * * ?"
+      edit: true
+      envKey: DAILY_TASK_CRON
+      labelEn: "Daily Task Cron"
+      labelZh: "每日任务 Cron 表达式"
+      required: true
+      type: text
+      label:
+        en: "Daily Task Cron"
+        es-es: "Daily Task Cron"
+        ja: "Daily Task Cron"
+        ms: "Daily Task Cron"
+        pt-br: "Daily Task Cron"
+        ru: "Daily Task Cron"
+        ko: "Daily Task Cron"
+        zh-Hant: "每日任务 Cron 表达式"
+        zh: "每日任务 Cron 表达式"
+        tr: "Daily Task Cron"

@@ -1,0 +1,32 @@
+name: BiliTool
+tags:
+  - Tool
+title: BiliTool
+description: "B 站（bilibili）自动任务工具，支持多账号、Web 面板、定时任务与通知推送。"
+additionalProperties:
+  key: bilitool
+  name: BiliTool
+  tags:
+    - Tool
+  shortDescZh: "B 站（bilibili）自动任务工具，支持多账号、Web 面板、定时任务与通知推送。"
+  shortDescEn: "Automate recurring Bilibili tasks with a Web panel, multi-account support, schedules, and notifications."
+  description:
+    en: "Automate recurring Bilibili tasks with a Web panel, multi-account support, schedules, and notifications."
+    es-es: "Automate recurring Bilibili tasks with a Web panel, multi-account support, schedules, and notifications."
+    ja: "Automate recurring Bilibili tasks with a Web panel, multi-account support, schedules, and notifications."
+    ms: "Automate recurring Bilibili tasks with a Web panel, multi-account support, schedules, and notifications."
+    pt-br: "Automate recurring Bilibili tasks with a Web panel, multi-account support, schedules, and notifications."
+    ru: "Automate recurring Bilibili tasks with a Web panel, multi-account support, schedules, and notifications."
+    ko: "Automate recurring Bilibili tasks with a Web panel, multi-account support, schedules, and notifications."
+    zh-Hant: "B 站（bilibili）自动任务工具，支持多账号、Web 面板、定时任务与通知推送。"
+    zh: "B 站（bilibili）自动任务工具，支持多账号、Web 面板、定时任务与通知推送。"
+    tr: "Automate recurring Bilibili tasks with a Web panel, multi-account support, schedules, and notifications."
+  type: tool
+  crossVersionUpdate: true
+  limit: 0
+  architectures:
+    - amd64
+    - arm64
+  website: https://github.com/RayWangQvQ/BiliBiliToolPro
+  github: https://github.com/RayWangQvQ/BiliBiliToolPro
+  document: https://github.com/RayWangQvQ/BiliBiliToolPro/blob/main/docs/configuration.md
