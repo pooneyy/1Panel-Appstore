@@ -1,5 +1,5 @@
 services:
-  frontend:
+  multica-frontend:
     image: ghcr.io/multica-ai/multica-web:v0.18.0
     container_name: ${CONTAINER_NAME}
     restart: always
@@ -13,7 +13,7 @@ services:
       - backend
     labels:
       createdBy: Apps
-  backend:
+  multica-backend:
     image: ghcr.io/multica-ai/multica-backend:v0.18.0
     container_name: ${CONTAINER_NAME}-backend
     restart: always
@@ -36,7 +36,7 @@ services:
       - ./uploads:/app/data/uploads
     labels:
       createdBy: Apps
-  gateway:
+  multica-gateway:
     image: nginx:alpine
     container_name: ${CONTAINER_NAME}-gateway
     restart: always
