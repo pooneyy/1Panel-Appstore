@@ -18,7 +18,9 @@
 
 ***
 
-<!-- ### New This Week -->
+### New This Week
+
+<table border="0" cellpadding="10" cellspacing="0"><tr><td width="33%" valign="top" align="center"><a href="https://github.com/pooneyy/1Panel-Appstore/tree/localApps/apps/multica"><img src="https://raw.githubusercontent.com/pooneyy/1Panel-Appstore/refs/heads/localApps/apps/multica/logo.png" alt="Multica" width="64" height="64"><br><strong>Multica</strong></a><br>The team workspace for your coding agents. Multica connects coding agents such as Claude Code, Codex, and Antigravity to one shared board for issues, scheduled checks, and diff review.</td><td width="33%" valign="top" align="center"><a href="https://github.com/pooneyy/1Panel-Appstore/tree/localApps/apps/paseo"><img src="https://raw.githubusercontent.com/pooneyy/1Panel-Appstore/refs/heads/localApps/apps/paseo/logo.png" alt="Paseo" width="64" height="64"><br><strong>Paseo</strong></a><br>Open-source agentic development environment for orchestrating multiple coding agents from desktop, mobile, web, and CLI.</td><td width="33%" valign="top" align="center"><a href="https://github.com/pooneyy/1Panel-Appstore/tree/localApps/apps/roomusic"><img src="https://raw.githubusercontent.com/pooneyy/1Panel-Appstore/refs/heads/localApps/apps/roomusic/logo.png" alt="ROOMusic" width="64" height="64"><br><strong>ROOMusic</strong></a><br>Your private AI music steward and streaming server</td></tr></table>
 
 <!-- ### Coming Soon -->
 
