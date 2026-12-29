@@ -119,6 +119,10 @@
       "groupName": "GitLab"
     },
     {
+      "matchPackageNames": ["ghcr.io/leslieleung/glean**"],
+      "groupName": "glean"
+    },
+    {
       "matchPackageNames": ["ghcr.io/multica-ai/multica**"],
       "groupName": "multica"
     },
