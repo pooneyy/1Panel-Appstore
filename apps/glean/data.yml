@@ -1,0 +1,35 @@
+name: Glean
+tags:
+  - 实用工具
+title: "Glean 拾灵"
+description: "自托管的 RSS 阅读器与个人知识管理工具"
+additionalProperties:
+  key: glean
+  name: Glean
+  tags:
+    - Tool
+  shortDescZh: "自托管的 RSS 阅读器与个人知识管理工具"
+  shortDescEn: "A self-hosted RSS reader and personal knowledge management tool"
+  description:
+    en: "A self-hosted RSS reader and personal knowledge management tool"
+    es-es: "Un lector RSS autoalojado y herramienta de gestion personal del conocimiento"
+    ja: "セルフホスト型の RSS リーダーおよび個人知識管理ツール"
+    ms: "Pembaca RSS hos kendiri dan alat pengurusan pengetahuan peribadi"
+    pt-br: "Um leitor de RSS auto-hospedado e ferramenta de gestão pessoal do conhecimento"
+    ru: "Самостоятельно размещаемый RSS-ридер и инструмент управления личными знаниями"
+    ko: "셀프 호스팅 RSS 리더 및 개인 지식 관리 도구"
+    zh-Hant: "自託管的 RSS 閱讀器與個人知識管理工具"
+    zh: "自托管的 RSS 阅读器与个人知识管理工具"
+    tr: "Kendi barındırılan RSS okuyucusu ve kişisel bilgi yönetim aracı"
+  type: website
+  crossVersionUpdate: true
+  limit: 0
+  batchInstallSupport: true
+  architectures:
+    - amd64
+    - arm64
+  recommend: 0
+  website: https://github.com/LeslieLeung/glean
+  github: https://github.com/LeslieLeung/glean
+  document: https://github.com/LeslieLeung/glean/blob/main/DEPLOY.md
+  memoryRequired: 1024

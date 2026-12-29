@@ -1,0 +1,117 @@
+x-glean-backend-environment: &glean-backend-env
+  DATABASE_URL: "postgresql+asyncpg://${PANEL_DB_USER}:${PANEL_DB_USER_PASSWORD}@${PANEL_DB_HOST}:${PANEL_DB_PORT}/${PANEL_DB_NAME}"
+  REDIS_URL: "redis://${PANEL_REDIS_ROOT_PASSWORD:+:${PANEL_REDIS_ROOT_PASSWORD}@}${PANEL_REDIS_HOST}:${PANEL_REDIS_PORT:-6379}/0"
+  SECRET_KEY: ${JWT_SECRET_KEY}
+  VECTOR_BACKEND: pgvector
+  LOG_LEVEL: INFO
+  LOG_ROTATION: "100 MB"
+  LOG_RETENTION: "30 days"
+  LOG_COMPRESSION: gz
+  LOG_SERIALIZE: "false"
+  SSRF_ALLOW_PRIVATE: "false"
+
+services:
+  glean-backend:
+    image: ghcr.io/leslieleung/glean-backend:0.3.0
+    container_name: ${CONTAINER_NAME}-glean-backend
+    restart: always
+    networks:
+      - 1panel-network
+    environment:
+      <<: *glean-backend-env
+      CORS_ORIGINS: '["http://localhost", "http://localhost:3000", "http://localhost:3001"]'
+      DEBUG: false
+      RUN_MIGRATIONS: true
+      CREATE_ADMIN: true
+      ADMIN_USERNAME: ${ADMIN_USERNAME}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+      ADMIN_ROLE: super_admin
+      LOG_FILE: /app/logs/glean-api.log
+    volumes:
+      - ./logs:/app/logs
+    command:
+      - uv
+      - run
+      - "--no-sync"
+      - uvicorn
+      - glean_api.main:app
+      - "--host=0.0.0.0"
+      - "--port=8000"
+    healthcheck:
+      test:
+        - CMD
+        - curl
+        - "-f"
+        - http://localhost:8000/api/health
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+    labels:
+      createdBy: Apps
+  glean-worker:
+    image: ghcr.io/leslieleung/glean-backend:0.3.0
+    container_name: ${CONTAINER_NAME}-glean-worker
+    restart: always
+    networks:
+      - 1panel-network
+    environment:
+      <<: *glean-backend-env
+      LOG_FILE: /app/logs/glean-worker.log
+    volumes:
+      - ./logs:/app/logs
+    depends_on:
+      glean-backend:
+        condition: service_healthy
+    command:
+      - uv
+      - run
+      - "--no-sync"
+      - arq
+      - glean_worker.main.WorkerSettings
+    labels:
+      createdBy: Apps
+  glean-web:
+    image: ghcr.io/leslieleung/glean-web:0.3.0
+    container_name: ${CONTAINER_NAME}-glean-web
+    restart: always
+    networks:
+      - 1panel-network
+    depends_on:
+      glean-backend:
+        condition: service_started
+    labels:
+      createdBy: Apps
+  glean-admin:
+    image: ghcr.io/leslieleung/glean-admin:0.3.0
+    container_name: ${CONTAINER_NAME}-glean-admin
+    restart: always
+    networks:
+      - 1panel-network
+    depends_on:
+      glean-backend:
+        condition: service_started
+    labels:
+      createdBy: Apps
+  glean-nginx:
+    image: nginx:alpine
+    container_name: ${CONTAINER_NAME}
+    restart: always
+    networks:
+      - 1panel-network
+    ports:
+      - ${PANEL_APP_PORT_HTTP}:80
+    volumes:
+      - ./conf/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    depends_on:
+      glean-backend:
+        condition: service_started
+      glean-web:
+        condition: service_started
+      glean-admin:
+        condition: service_started
+    labels:
+      createdBy: Apps
+networks:
+  1panel-network:
+    external: true
