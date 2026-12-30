@@ -1,0 +1,163 @@
+additionalProperties:
+  formFields:
+    - default: 8080
+      envKey: PANEL_APP_PORT_HTTP
+      labelZh: HTTP 端口
+      labelEn: HTTP Port
+      label:
+        zh: HTTP 端口
+        zh-Hant: HTTP 連接埠
+        en: HTTP Port
+        es-es: Puerto HTTP
+        fa: درگاه HTTP
+        ja: HTTP ポート
+        ko: HTTP 포트
+        ms: Port HTTP
+        pt-br: Porta HTTP
+        ru: HTTP Порт
+        tr: HTTP Portu
+      description:
+        zh: "设置应用的 HTTP 访问端口，有效范围: 1-65535"
+        zh-Hant: "設定應用程式的 HTTP 存取連接埠，有效範圍: 1-65535"
+        en: "Set the HTTP access port for the application, valid range: 1-65535"
+        es-es: "Configure el puerto de acceso HTTP de la aplicación, rango válido: 1-65535"
+        fa: "پورت دسترسی HTTP برنامه را تنظیم کنید، محدوده معتبر: 1-65535"
+        ja: "アプリケーションのHTTPアクセスポートを設定します。有効範囲: 1-65535"
+        ko: "애플리케이션의 HTTP 접근 포트를 설정합니다. 유효 범위: 1-65535"
+        ms: "Tetapkan port akses HTTP untuk aplikasi, julat sah: 1-65535"
+        pt-br: "Defina a porta de acesso HTTP para o aplicativo, intervalo válido: 1-65535"
+        ru: "Установите порт доступа HTTP для приложения, допустимый диапазон: 1-65535"
+        tr: "Uygulama için HTTP erişim portunu ayarlayın, geçerli aralık: 1-65535"
+      required: true
+      type: number
+      edit: true
+      rule: paramPort
+    - default: "false"
+      envKey: NUXT_TRUST_PROXY
+      labelEn: "Trust Proxy"
+      labelZh: "信任反向代理"
+      label:
+        zh: "信任反向代理"
+        zh-Hant: "信任反向代理"
+        en: "Trust Proxy"
+        es-es: "Confiar en el Proxy Inverso"
+        fa: "اعتماد به پروکسی معکوس"
+        ja: "リバースプロキシを信頼する"
+        ko: "역프록시 신뢰"
+        ms: "Percayai Proksi Terbalik"
+        pt-br: "Confiar no Proxy Reverso"
+        ru: "Доверять обратному прокси"
+        tr: "Ters Proxy'ye Güven"
+      description:
+        zh: "仅当 HTTP 端口只可由可信反向代理访问，且代理会把客户端传入的 X-Forwarded-For 替换为真实客户端 IP 时设为 true；否则保持 false"
+        zh-Hant: "僅當 HTTP 連接埠只可由受信任的反向代理存取，且代理會將用戶端傳入的 X-Forwarded-For 替換為真實用戶端 IP 時設為 true；否則保持 false"
+        en: "Set to true only when the HTTP port is reachable exclusively through a trusted reverse proxy that replaces client-supplied X-Forwarded-For headers with the real client IP; otherwise keep false"
+        es-es: "Establezca true solo cuando el puerto HTTP sea accesible únicamente a través de un proxy inverso de confianza que reemplace las cabeceras X-Forwarded-For enviadas por el cliente con la IP real del cliente; de lo contrario, mantenga false"
+        fa: "تنها زمانی که پورت HTTP فقط از طریق یک پروکسی معکوس معتبر قابل دسترسی است و پروکسی هدر X-Forwarded-For ارسال‌شده توسط کلاینت را با IP واقعی کلاینت جایگزین می‌کند، مقدار true را تنظیم کنید؛ در غیر این صورت false را حفظ کنید"
+        ja: "HTTP ポートに信頼できるリバースプロキシ経由でのみアクセスでき、かつそのプロキシがクライアントから送信された X-Forwarded-For ヘッダーを実際のクライアント IP に置き換える場合にのみ true を設定してください。それ以外は false のままにしてください"
+        ko: "HTTP 포트에 신뢰할 수 있는 역프록시를 통해서만 접근할 수 있고, 해당 프록시가 클라이언트가 보낸 X-Forwarded-For 헤더를 실제 클라이언트 IP로 대체하는 경우에만 true로 설정하십시오. 그렇지 않으면 false로 유지하십시오"
+        ms: "Tetapkan true hanya apabila port HTTP boleh dicapai secara eksklusif melalui proksi terbalik yang dipercayai yang menggantikan header X-Forwarded-For daripada pelanggan dengan IP pelanggan yang sebenar; jika tidak, kekalkan false"
+        pt-br: "Defina como true somente quando a porta HTTP for acessível exclusivamente por meio de um proxy reverso confiável que substitua os cabeçalhos X-Forwarded-For enviados pelo cliente pelo IP real do cliente; caso contrário, mantenha false"
+        ru: "Установите true только если HTTP-порт доступен исключительно через доверенный обратный прокси, который заменяет переданные клиентом заголовки X-Forwarded-For на реальный IP-адрес клиента; в остальных случаях оставьте false"
+        tr: "true değerini yalnızca HTTP portu güvenilir bir ters proxy üzerinden erişilebiliyorsa ve bu proxy istemciden gelen X-Forwarded-For başlığını gerçek istemci IP adresiyle değiştiriyorsa ayarlayın; aksi hâlde false değerini koruyun"
+      values:
+        - label: "true"
+          value: "true"
+        - label: "false"
+          value: "false"
+      required: true
+      type: select
+      edit: true
+    - default: ""
+      envKey: NUXT_APP_SECRET
+      labelEn: "App Secret"
+      labelZh: "应用密钥"
+      label:
+        zh: "应用密钥"
+        zh-Hant: "應用程式金鑰"
+        en: "App Secret"
+        es-es: "Secreto de la Aplicación"
+        fa: "راز برنامه"
+        ja: "アプリシークレット"
+        ko: "앱 시크릿"
+        ms: "Rahsia Aplikasi"
+        pt-br: "Segredo do Aplicativo"
+        ru: "Секрет приложения"
+        tr: "Uygulama Gizli Anahtarı"
+      description:
+        zh: "用于 OG 分享图片签名的私有密钥，至少 32 个字符，建议使用 `openssl rand -hex 32` 生成；留空时应用会自动生成并保存在 data/.app-secret。多实例部署需使用相同密钥并纳入备份"
+        zh-Hant: "用於 OG 分享圖片簽名的私密金鑰，至少 32 個字元，建議使用 `openssl rand -hex 32` 產生；留空時應用程式會自動產生並儲存在 data/.app-secret。多實例部署需使用相同金鑰並納入備份"
+        en: "Private key of at least 32 characters used to sign OG share preview images; it is recommended to generate one with `openssl rand -hex 32`. Leave empty to let the app generate and persist data/.app-secret automatically; use the same secret across replicas and include it in backups"
+        es-es: "Clave privada de al menos 32 caracteres utilizada para firmar las imágenes de vista previa para compartir (OG); se recomienda generarla con `openssl rand -hex 32`. Déjela vacía para que la aplicación genere y guarde data/.app-secret automáticamente; utilice la misma clave en todas las réplicas e inclúyala en las copias de seguridad"
+        fa: "کلید خصوصی با حداقل 32 کاراکتر برای امضای تصاویر پیش‌نمایش اشتراک‌گذاری (OG)؛ توصیه می‌شود آن را با `openssl rand -hex 32` ایجاد کنید. آن را خالی بگذارید تا برنامه به‌طور خودکار data/.app-secret را ایجاد و ذخیره کند؛ در استقرار چندنمونه‌ای از همان کلید در همه نمونه‌ها استفاده کنید و آن را در پشتیبان‌گیری‌ها لحاظ نمایید"
+        ja: "OG 共有プレビュー画像の署名に使用する 32 文字以上の秘密キーです。`openssl rand -hex 32` での生成を推奨します。空欄にするとアプリが data/.app-secret を自動生成して保存します。複数インスタンス構成では同じキーを使用し、バックアップにも含めてください"
+        ko: "OG 공유 미리보기 이미지 서명에 사용되는 32자 이상의 비밀 키입니다. `openssl rand -hex 32`로 생성하는 것을 권장합니다. 비워 두면 앱이 data/.app-secret을 자동으로 생성하여 저장합니다. 다중 인스턴스 배포에서는 동일한 키를 사용하고 백업에 포함하십시오"
+        ms: "Kunci persendirian sekurang-kurangnya 32 aksara yang digunakan untuk menandatangani imej pratonton perkongsian OG; disyorkan untuk menjananya dengan `openssl rand -hex 32`. Biarkan kosong supaya aplikasi menjana dan menyimpan data/.app-secret secara automatik; gunakan kunci yang sama merentas replika dan sertakannya dalam sandaran"
+        pt-br: "Chave privada de pelo menos 32 caracteres usada para assinar imagens de pré-visualização de compartilhamento OG; recomenda-se gerá-la com `openssl rand -hex 32`. Deixe em branco para que o aplicativo gere e persista data/.app-secret automaticamente; use a mesma chave em todas as réplicas e inclua-a nos backups"
+        ru: "Закрытый ключ длиной не менее 32 символов, используемый для подписи OG-изображений предпросмотра при публикации ссылок; рекомендуется сгенерировать его с помощью `openssl rand -hex 32`. Оставьте пустым, чтобы приложение автоматически создало и сохранило data/.app-secret; при нескольких репликах используйте одинаковый ключ и включите его в резервные копии"
+        tr: "OG paylaşım önizleme görsellerini imzalamak için kullanılan en az 32 karakterli özel anahtar; `openssl rand -hex 32` ile oluşturulması önerilir. Boş bırakılırsa uygulama data/.app-secret dosyasını otomatik olarak oluşturup kaydeder; çoklu örnek dağıtımlarında aynı anahtarı kullanın ve yedeklere dahil edin"
+      required: false
+      type: password
+      edit: true
+    - default: ""
+      envKey: NUXT_SESSION_PASSWORD
+      labelEn: "Session Secret"
+      labelZh: "会话密钥"
+      label:
+        zh: "会话密钥"
+        zh-Hant: "工作階段金鑰"
+        en: "Session Secret"
+        es-es: "Secreto de Sesión"
+        fa: "راز نشست"
+        ja: "セッションシークレット"
+        ko: "세션 시크릿"
+        ms: "Rahsia Sesi"
+        pt-br: "Segredo de Sessão"
+        ru: "Секрет сессии"
+        tr: "Oturum Gizli Anahtarı"
+      description:
+        zh: "用于加密登录会话与相册访问授权的私有密钥，至少 32 个字符，建议使用 `openssl rand -hex 32` 生成；留空时应用会自动生成并保存在 data/.session-password。修改此值会使所有登录会话与相册访问授权失效，多实例部署需使用相同密钥并纳入备份"
+        zh-Hant: "用於加密登入工作階段與相簿存取授權的私密金鑰，至少 32 個字元，建議使用 `openssl rand -hex 32` 產生；留空時應用程式會自動產生並儲存在 data/.session-password。變更此值會使所有登入工作階段與相簿存取授權失效，多實例部署需使用相同金鑰並納入備份"
+        en: "Private key of at least 32 characters used to encrypt login sessions and album access grants; it is recommended to generate one with `openssl rand -hex 32`. Leave empty to let the app generate and persist data/.session-password automatically; changing this value invalidates all login sessions and album access grants, so use the same secret across replicas and include it in backups"
+        es-es: "Clave privada de al menos 32 caracteres utilizada para cifrar las sesiones de inicio de sesión y las autorizaciones de acceso a álbumes; se recomienda generarla con `openssl rand -hex 32`. Déjela vacía para que la aplicación genere y guarde data/.session-password automáticamente; cambiar este valor invalida todas las sesiones y autorizaciones de acceso, por lo que debe utilizar la misma clave en todas las réplicas e incluirla en las copias de seguridad"
+        fa: "کلید خصوصی با حداقل 32 کاراکتر برای رمزگذاری نشست‌های ورود و مجوزهای دسترسی به آلبوم؛ توصیه می‌شود آن را با `openssl rand -hex 32` ایجاد کنید. آن را خالی بگذارید تا برنامه به‌طور خودکار data/.session-password را ایجاد و ذخیره کند؛ تغییر این مقدار همه نشست‌های ورود و مجوزهای دسترسی به آلبوم را باطل می‌کند، بنابراین در استقرار چندنمونه‌ای از همان کلید در همه نمونه‌ها استفاده کنید و آن را در پشتیبان‌گیری‌ها لحاظ نمایید"
+        ja: "ログインセッションとアルバムアクセス権の暗号化に使用する 32 文字以上の秘密キーです。`openssl rand -hex 32` での生成を推奨します。空欄にするとアプリが data/.session-password を自動生成して保存します。この値を変更するとすべてのログインセッションとアルバムアクセス権が無効になるため、複数インスタンス構成では同じキーを使用し、バックアップにも含めてください"
+        ko: "로그인 세션과 앨범 접근 권한 암호화에 사용되는 32자 이상의 비밀 키입니다. `openssl rand -hex 32`로 생성하는 것을 권장합니다. 비워 두면 앱이 data/.session-password을 자동으로 생성하여 저장합니다. 이 값을 변경하면 모든 로그인 세션과 앨범 접근 권한이 무효화되므로 다중 인스턴스 배포에서는 동일한 키를 사용하고 백업에 포함하십시오"
+        ms: "Kunci persendirian sekurang-kurangnya 32 aksara yang digunakan untuk menyulitkan sesi log masuk dan geran akses album; disyorkan untuk menjananya dengan `openssl rand -hex 32`. Biarkan kosong supaya aplikasi menjana dan menyimpan data/.session-password secara automatik; menukar nilai ini membatalkan semua sesi log masuk dan geran akses album, jadi gunakan kunci yang sama merentas replika dan sertakannya dalam sandaran"
+        pt-br: "Chave privada de pelo menos 32 caracteres usada para criptografar sessões de login e autorizações de acesso a álbuns; recomenda-se gerá-la com `openssl rand -hex 32`. Deixe em branco para que o aplicativo gere e persista data/.session-password automaticamente; alterar esse valor invalida todas as sessões de login e autorizações de acesso, por isso use a mesma chave em todas as réplicas e inclua-a nos backups"
+        ru: "Закрытый ключ длиной не менее 32 символов, используемый для шифрования сеансов входа и прав доступа к альбомам; рекомендуется сгенерировать его с помощью `openssl rand -hex 32`. Оставьте пустым, чтобы приложение автоматически создало и сохранило data/.session-password; изменение этого значения делает недействительными все сеансы входа и права доступа, поэтому при нескольких репликах используйте одинаковый ключ и включите его в резервные копии"
+        tr: "Oturum açma oturumlarını ve albüm erişim yetkilerini şifrelemek için kullanılan en az 32 karakterli özel anahtar; `openssl rand -hex 32` ile oluşturulması önerilir. Boş bırakılırsa uygulama data/.session-password dosyasını otomatik olarak oluşturup kaydeder; bu değerin değiştirilmesi tüm oturum açma oturumlarını ve albüm erişim yetkilerini geçersiz kılar, bu nedenle çoklu örnek dağıtımlarında aynı anahtarı kullanın ve yedeklere dahil edin"
+      required: false
+      type: password
+      edit: true
+    - default: ""
+      envKey: NUXT_NOMINATIM_BASE_URL
+      labelEn: "Nominatim Base URL"
+      labelZh: "Nominatim 服务地址"
+      label:
+        zh: "Nominatim 服务地址"
+        zh-Hant: "Nominatim 服務位址"
+        en: "Nominatim Base URL"
+        es-es: "URL base de Nominatim"
+        fa: "آدرس پایه Nominatim"
+        ja: "Nominatim ベース URL"
+        ko: "Nominatim 기본 URL"
+        ms: "URL Asas Nominatim"
+        pt-br: "URL Base do Nominatim"
+        ru: "Базовый URL Nominatim"
+        tr: "Nominatim Temel URL'si"
+      description:
+        zh: "自定义 Nominatim 反向地理编码服务地址，用于将照片 GPS 坐标转换为城市、国家等地名；默认可留空，官方 API 不可访问时可填写自建服务或代理地址"
+        zh-Hant: "自訂 Nominatim 反向地理編碼服務位址，用於將照片 GPS 座標轉換為城市、國家等地名；預設可留空，官方 API 無法存取時可填寫自架服務或代理位址"
+        en: "Custom Nominatim reverse geocoding base URL used to turn photo GPS coordinates into place names. Leave empty for the default; set a self-hosted service or proxy when the official API is unreachable"
+        es-es: "URL base personalizada del servicio de geocodificación inversa Nominatim, utilizada para convertir las coordenadas GPS de las fotos en nombres de lugares como ciudades o países. Déjela vacía para usar el valor predeterminado; indique un servicio propio o un proxy cuando la API oficial no sea accesible"
+        fa: "آدرس پایه سفارشی سرویس معکوس‌جغرافیایی Nominatim برای تبدیل مختصات GPS عکس‌ها به نام مکان‌هایی مانند شهر یا کشور. برای استفاده از مقدار پیش‌فرض خالی بگذارید؛ هنگامی که API رسمی در دسترس نیست، آدرس سرویس خود یا پروکسی را وارد کنید"
+        ja: "写真の GPS 座標を都市や国などの地名に変換するための Nominatim 逆ジオコーディングサービスのベース URL です。既定値を使用する場合は空欄にしてください。公式 API に接続できない場合は、セルフホストサービスまたはプロキシのアドレスを指定してください"
+        ko: "사진의 GPS 좌표를 도시·국가 등의 장소 이름으로 변환하는 Nominatim 역지오코딩 서비스의 기본 URL입니다. 기본값을 사용하려면 비워 두십시오. 공식 API에 접근할 수 없는 경우 자체 호스팅 서비스나 프록시 주소를 입력하십시오"
+        ms: "URL asas perkhidmatan geokod songsang Nominatim tersuai untuk menukar koordinat GPS foto kepada nama tempat seperti bandar atau negara. Biarkan kosong untuk nilai lalai; tetapkan perkhidmatan sendiri atau proksi apabila API rasmi tidak boleh diakses"
+        pt-br: "URL base personalizada do serviço de geocodificação reversa Nominatim, usada para converter as coordenadas GPS das fotos em nomes de locais, como cidades ou países. Deixe em branco para usar o padrão; informe um serviço próprio ou proxy quando a API oficial estiver inacessível"
+        ru: "Пользовательский базовый URL сервиса обратного геокодирования Nominatim для преобразования GPS-координат фотографий в названия мест (городов, стран). Оставьте пустым для значения по умолчанию; если официальный API недоступен, укажите адрес собственного сервиса или прокси"
+        tr: "Fotoğrafların GPS koordinatlarını şehir veya ülke gibi yer adlarına dönüştüren özel Nominatim ters coğrafi kodlama servisi temel URL'si. Varsayılanı kullanmak için boş bırakın; resmî API'ye erişilemiyorsa kendi sunucunuzun veya bir vekil sunucunun adresini girin"
+      required: false
+      type: text
+      edit: true

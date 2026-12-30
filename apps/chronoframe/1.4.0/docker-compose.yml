@@ -1,0 +1,21 @@
+services:
+  chronoframe:
+    image: hoshinosuzumi/chronoframe:1.4.0
+    container_name: ${CONTAINER_NAME}
+    restart: always
+    networks:
+      - 1panel-network
+    ports:
+      - ${PANEL_APP_PORT_HTTP}:3000
+    environment:
+      NUXT_TRUST_PROXY: ${NUXT_TRUST_PROXY}
+      NUXT_APP_SECRET: ${NUXT_APP_SECRET}
+      NUXT_SESSION_PASSWORD: ${NUXT_SESSION_PASSWORD}
+      NUXT_NOMINATIM_BASE_URL: ${NUXT_NOMINATIM_BASE_URL}
+    volumes:
+      - ./data:/app/data
+    labels:
+      createdBy: Apps
+networks:
+  1panel-network:
+    external: true

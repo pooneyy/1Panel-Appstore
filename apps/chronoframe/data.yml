@@ -1,0 +1,34 @@
+name: ChronoFrame
+tags:
+  - Media
+  - Website
+title: ChronoFrame
+description: "自托管个人照片画廊，支持在线照片管理与相册、Live/Motion 实况照片、EXIF 解析、地理位置识别与探索地图。"
+additionalProperties:
+  key: chronoframe
+  name: ChronoFrame
+  tags:
+    - Media
+    - Website
+  shortDescZh: "自托管个人照片画廊，支持相册、实况照片、EXIF 与地图探索"
+  shortDescEn: "Self-hosted personal photo gallery with albums, Live Photos, EXIF and map exploration"
+  description:
+    en: "Self-hosted personal gallery application with online photo management and albums, supporting Live/Motion Photos, EXIF parsing, geolocation recognition, and an explore map."
+    es-es: "Self-hosted personal gallery application with online photo management and albums, supporting Live/Motion Photos, EXIF parsing, geolocation recognition, and an explore map."
+    ja: "Self-hosted personal gallery application with online photo management and albums, supporting Live/Motion Photos, EXIF parsing, geolocation recognition, and an explore map."
+    ms: "Self-hosted personal gallery application with online photo management and albums, supporting Live/Motion Photos, EXIF parsing, geolocation recognition, and an explore map."
+    pt-br: "Self-hosted personal gallery application with online photo management and albums, supporting Live/Motion Photos, EXIF parsing, geolocation recognition, and an explore map."
+    ru: "Self-hosted personal gallery application with online photo management and albums, supporting Live/Motion Photos, EXIF parsing, geolocation recognition, and an explore map."
+    ko: "Self-hosted personal gallery application with online photo management and albums, supporting Live/Motion Photos, EXIF parsing, geolocation recognition, and an explore map."
+    zh-Hant: "自託管個人照片畫廊，支援線上照片管理與相簿、Live/Motion 實況照片、EXIF 解析、地理位置辨識與探索地圖。"
+    zh: "自托管个人照片画廊，支持在线照片管理与相册、Live/Motion 实况照片、EXIF 解析、地理位置识别与探索地图。"
+    tr: "Self-hosted personal gallery application with online photo management and albums, supporting Live/Motion Photos, EXIF parsing, geolocation recognition, and an explore map."
+  type: website
+  crossVersionUpdate: true
+  limit: 0
+  architectures:
+    - amd64
+    - arm64
+  website: https://chronoframe.art/
+  github: https://github.com/HoshinoSuzumi/chronoframe
+  document: https://docs.chronoframe.art/
