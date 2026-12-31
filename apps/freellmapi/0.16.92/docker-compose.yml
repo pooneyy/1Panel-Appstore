@@ -1,6 +1,6 @@
 services:
   freellmapi:
-    image: ghcr.io/tashfeenahmed/freellmapi:v0.16.92
+    image: ghcr.io/tashfeenahmed/freellmapi:v0.16.93
     container_name: ${CONTAINER_NAME}
     restart: always
     networks:
