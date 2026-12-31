@@ -2,16 +2,19 @@ services:
   notediscovery:
     image: ghcr.io/gamosoft/notediscovery:0.37.0
     container_name: ${CONTAINER_NAME}
+    restart: always
     ports:
       - ${PANEL_APP_PORT_HTTP}:8000
     volumes:
-      - ${APP_DATA}:/app/data
-      - ./plugins:/app/plugins
-      - ./config.yaml:/app/config.yaml
+      - ./data:/app/data
       - /etc/localtime:/etc/localtime:ro
     environment:
-      - AUTHENTICATION_ENABLED=${AUTHENTICATION_ENABLED}
-      - DEMO_MODE=${DEMO_MODE}
+      AUTHENTICATION_API_KEY: ${AUTHENTICATION_API_KEY}
+      AUTHENTICATION_PASSWORD: ${AUTHENTICATION_PASSWORD}
+      AUTHENTICATION_SECRET_KEY: ${AUTHENTICATION_SECRET_KEY}
+      MCP_ENABLED: ${MCP_ENABLED}
+      AUTHENTICATION_ENABLED: true
+      DEMO_MODE: false
     healthcheck:
       test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
       interval: 60s

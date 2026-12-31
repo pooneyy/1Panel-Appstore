@@ -5,102 +5,117 @@ additionalProperties:
       labelZh: HTTP 端口
       labelEn: HTTP Port
       label:
-        zh: HTTP 端口
-        zh-Hant: HTTP 連接埠
         en: HTTP Port
+        es-es: Puerto HTTP
         ja: HTTP ポート
         ko: HTTP 포트
         ms: Port HTTP
         pt-br: Porta HTTP
         ru: HTTP Порт
         tr: HTTP Portu
+        zh-Hant: HTTP 連接埠
+        zh: HTTP 端口
+      required: true
+      type: number
+      edit: true
+      rule: paramPort
       description:
-        zh: "设置应用的 HTTP 访问端口，有效范围: 1-65535"
-        zh-Hant: "設定應用程式的 HTTP 存取連接埠，有效範圍: 1-65535"
         en: "Set the HTTP access port for the application, valid range: 1-65535"
+        es-es: "Establezca el puerto de acceso HTTP de la aplicación, rango válido: 1-65535"
         ja: "アプリケーションのHTTPアクセスポートを設定します。有効範囲: 1-65535"
         ko: "애플리케이션의 HTTP 접근 포트를 설정합니다. 유효 범위: 1-65535"
         ms: "Tetapkan port akses HTTP untuk aplikasi, julat sah: 1-65535"
         pt-br: "Defina a porta de acesso HTTP para o aplicativo, intervalo válido: 1-65535"
         ru: "Установите порт доступа HTTP для приложения, допустимый диапазон: 1-65535"
         tr: "Uygulama için HTTP erişim portunu ayarlayın, geçerli aralık: 1-65535"
-      required: true
-      type: number
-      edit: true
-      rule: paramPort
-    - default: ./data
-      envKey: APP_DATA
-      labelZh: 持久化笔记与数据
-      labelEn: Persist notes and data
+        zh-Hant: "設定應用程式的 HTTP 存取連接埠，有效範圍: 1-65535"
+        zh: "设置应用的 HTTP 访问端口，有效范围: 1-65535"
+    - default: notediscovery
+      envKey: AUTHENTICATION_PASSWORD
+      labelZh: 登录密码
+      labelEn: Login Password
       label:
-        zh: 持久化笔记与数据
-        zh-Hant: 持久化筆記與數據
-        en: Persist notes and data
-        ja: ノートとデータの永続化
-        ko: 노트 및 데이터 지속화
-        ms: Kekalkan nota dan data
-        pt-br: Persistir notas e dados
-        ru: Сохранять заметки и данные
-        tr: Notları ve verileri kalıcı hale getir
-      required: true
-      type: text
-      edit: true
-    - default: "true"
-      envKey: AUTHENTICATION_ENABLED
-      labelZh: 启用/禁用身份验证
-      labelEn: Enable/Disable Authentication
-      label:
-        zh: 启用/禁用身份验证
-        zh-Hant: 啟用/禁用身份驗證
-        en: Enable/Disable Authentication
-        ja: 認証の有効/無効
-        ko: 인증 사용/사용 안 함
-        ms: Dayakan/Nyahdayakan Pengesahan
-        pt-br: Habilitar/Desabilitar Autenticação
-        ru: Включить/Выключить аутентификацию
-        tr: Kimlik Doğrulamayı Etkinleştir/Devre Dışı Bırak
+        en: Login Password
+        es-es: Contraseña de inicio de sesión
+        ja: ログインパスワード
+        ko: 로그인 비밀번호
+        ms: Kata Laluan Log Masuk
+        pt-br: Senha de Login
+        ru: Пароль входа
+        tr: Giriş Parolası
+        zh-Hant: 登入密碼
+        zh: 登录密码
       description:
-        zh: 身份验证密码在 config.yaml 修改
-        zh-Hant: 身份驗證密碼在 config.yaml 修改
-        en: Authentication password is modified in config.yaml
-        ja: 認証パスワードは config.yaml で変更します
-        ko: 인증 비밀번호는 config.yaml에서 수정합니다
-        ms: Kata laluan pengesahan diubah dalam config.yaml
-        pt-br: A senha de autenticação é modificada no config.yaml
-        ru: Пароль аутентификации изменяется в файле config.yaml
-        tr: Kimlik doğrulama parolası config.yaml dosyasında değiştirilir
+        en: "Password for signing in to the web UI"
+        es-es: "Contraseña para iniciar sesión en la interfaz web"
+        ja: "Web UI へのログイン用パスワード"
+        ko: "웹 UI 로그인용 비밀번호"
+        ms: "Kata laluan untuk log masuk ke UI web"
+        pt-br: "Senha para login na interface web"
+        ru: "Пароль для входа в веб-интерфейс"
+        tr: "Web arayüzüne giriş için parola"
+        zh-Hant: "用於登入 Web 介面的密碼"
+        zh: "用于登录 Web 界面的密码"
+      required: true
+      type: password
+      edit: true
+      random: true
+      rule: paramComplexity
+    - default: ""
+      envKey: AUTHENTICATION_API_KEY
+      labelZh: API 密钥
+      labelEn: API Key
+      label:
+        en: API Key
+        es-es: Clave API
+        ja: API キー
+        ko: API 키
+        ms: Kunci API
+        pt-br: Chave de API
+        ru: API-ключ
+        tr: API Anahtarı
+        zh-Hant: API 密鑰
+        zh: API 密钥
+      description:
+        en: "Used to authenticate MCP and external API endpoints; must be configured when enabling the MCP server; when left empty, the admin UI and API are only accessible via a login session"
+        es-es: "Se utiliza para autenticar los puntos de acceso MCP y de API externos; debe configurarse al habilitar el servidor MCP; si se deja vacío, la interfaz de administración y la API solo son accesibles mediante una sesión de inicio de sesión"
+        ja: "MCP および外部 API エンドポイントの認証に使用します。MCP サーバーを有効にする場合は設定が必要です。空欄の場合、管理画面と API はログインセッション経由でのみアクセスできます"
+        ko: "MCP 및 외부 API 엔드포인트 인증에 사용됩니다. MCP 서버를 활성화할 때 설정해야 합니다. 비워 두면 관리 화면과 API는 로그인 세션을 통해서만 액세스할 수 있습니다"
+        ms: "Digunakan untuk mengesahkan titik akhir MCP dan API luaran; perlu ditetapkan apabila mengaktifkan pelayan MCP; jika dibiarkan kosong, antara muka pengurusan dan API hanya boleh diakses melalui sesi log masuk"
+        pt-br: "Usada para autenticar endpoints MCP e de API externos; deve ser configurada ao habilitar o servidor MCP; se deixada em branco, a interface de administração e a API só podem ser acessadas por meio de uma sessão de login"
+        ru: "Используется для аутентификации эндпоинтов MCP и внешних API; необходимо задать при включении MCP-сервера; если оставить пустым, к панели управления и API можно будет получить доступ только через сессию входа"
+        tr: "MCP ve harici API uç noktalarının kimlik doğrulaması için kullanılır; MCP sunucusunu etkinleştirirken yapılandırılmalıdır; boş bırakılırsa yönetim arayüzüne ve API'ye yalnızca oturum açma oturumu ile erişilebilir"
+        zh-Hant: "可用於 MCP 與外部 API 端點的鑑權，啟用 MCP 服務時須設定此項，留空時管理介面與 API 只能透過登入會話存取"
+        zh: "可用于 MCP 与外部 API 端点的鉴权，启用 MCP 服务时须配置此项，留空时管理界面和 API 只能靠登录会话访问"
       required: false
-      type: select
+      type: password
       edit: true
-      values:
-        - label: 启用 / Enable
-          value: "true"
-        - label: 禁用 / Disable
-          value: "false"
     - default: "false"
-      envKey: DEMO_MODE
-      labelZh: 演示模式
-      labelEn: Demo Mode
+      envKey: MCP_ENABLED
+      labelZh: 启用 MCP 服务
+      labelEn: Enable MCP Server
       label:
-        zh: 演示模式
-        zh-Hant: 演示模式
-        en: Demo Mode
-        ja: デモモード
-        ko: 데모 모드
-        ms: Mod Demo
-        pt-br: Modo Demonstração
-        ru: Демо-режим
-        tr: Demo Modu
+        en: Enable MCP Server
+        es-es: Habilitar servidor MCP
+        ja: MCP サーバーを有効化
+        ko: MCP 서버 사용
+        ms: Dayakan Pelayan MCP
+        pt-br: Habilitar Servidor MCP
+        ru: Включить MCP-сервер
+        tr: MCP Sunucusunu Etkinleştir
+        zh-Hant: 啟用 MCP 服務
+        zh: 启用 MCP 服务
       description:
-        zh: 启用速率限制和其他演示限制
-        zh-Hant: 啟用速率限制和其他演示限制
-        en: Enables rate limiting and other demo restrictions
-        ja: レート制限やその他のデモ制限を有効にします
-        ko: 속도 제한 및 기타 데모 제한을 활성화합니다
-        ms: Mengaktifkan had kadar dan sekatan demo lain
-        pt-br: Ativa a limitação de taxa e outras restrições de demonstração
-        ru: Включает ограничение скорости и другие демонстрационные ограничения
-        tr: Hız sınırlamasını ve diğer demo kısıtlamalarını etkinleştirir
+        en: "Serve Streamable HTTP at /mcp; the MCP API key must be set when enabling the MCP server"
+        es-es: "Expone Streamable HTTP en /mcp; al habilitar el servidor MCP es obligatorio configurar la clave API de MCP"
+        ja: "/mcp で Streamable HTTP を提供します。MCP サーバーを有効にする場合は MCP API キーを設定する必要があります"
+        ko: "/mcp에서 Streamable HTTP를 제공합니다. MCP 서버를 활성화할 때 MCP API 키를 설정해야 합니다"
+        ms: "Dedahkan Streamable HTTP di /mcp; kunci API MCP perlu ditetapkan apabila mengaktifkan pelayan MCP"
+        pt-br: "Expõe Streamable HTTP em /mcp; a chave de API MCP deve ser definida ao habilitar o servidor MCP"
+        ru: "Предоставляет Streamable HTTP по адресу /mcp; при включении MCP-сервера необходимо задать API-ключ MCP"
+        tr: "/mcp üzerinden Streamable HTTP sunar; MCP sunucusunu etkinleştirirken MCP API anahtarı ayarlanmalıdır"
+        zh-Hant: "在 /mcp 提供 Streamable HTTP；啟用 MCP 服務時須設定 MCP API 密鑰"
+        zh: "通过 /mcp 提供 Streamable HTTP；启用 MCP 服务时须设置 MCP API 密钥"
       required: false
       type: select
       edit: true
