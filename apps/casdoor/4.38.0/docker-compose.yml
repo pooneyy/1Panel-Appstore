@@ -1,6 +1,6 @@
 services:
   casdoor:
-    image: casbin/casdoor:v4.38.0
+    image: casbin/casdoor:v4.39.0
     container_name: ${CONTAINER_NAME}
     restart: always
     networks:
