@@ -117,6 +117,24 @@ additionalProperties:
         tr: "Kullanılacak LLM sağlayıcısını seçin. Özel bir LLM sağlayıcısı kullanıyorsanız `OpenAI` seçeneğini seçin ve LLM Base URL alanında Base URL'yi belirtin."
     - default: ""
       edit: true
+      envKey: HINDSIGHT_API_LLM_BASE_URL
+      labelEn: "LLM Base URL"
+      labelZh: "LLM Base URL"
+      label:
+        en: "LLM Base URL"
+        es-es: "URL base del LLM"
+        ja: "LLM ベース URL"
+        ms: "URL Asas LLM"
+        pt-br: "URL base do LLM"
+        ru: "Base URL для LLM"
+        ko: "LLM 기본 URL"
+        zh-Hant: "LLM Base URL"
+        zh: "LLM Base URL"
+        tr: "LLM Temel URL'si"
+      required: false
+      type: text
+    - default: ""
+      edit: true
       envKey: HINDSIGHT_API_LLM_API_KEY
       labelEn: "LLM API Key"
       labelZh: "LLM API 密钥"
@@ -150,24 +168,6 @@ additionalProperties:
         zh: "LLM 模型"
         tr: "LLM Modeli"
       required: true
-      type: text
-    - default: ""
-      edit: true
-      envKey: HINDSIGHT_API_LLM_BASE_URL
-      labelEn: "LLM Base URL"
-      labelZh: "LLM Base URL"
-      label:
-        en: "LLM Base URL"
-        es-es: "URL base del LLM"
-        ja: "LLM ベース URL"
-        ms: "URL Asas LLM"
-        pt-br: "URL base do LLM"
-        ru: "Base URL для LLM"
-        ko: "LLM 기본 URL"
-        zh-Hant: "LLM Base URL"
-        zh: "LLM Base URL"
-        tr: "LLM Temel URL'si"
-      required: false
       type: text
     - default: hindsight
       edit: true
