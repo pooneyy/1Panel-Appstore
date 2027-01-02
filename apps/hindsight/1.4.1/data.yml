@@ -1,0 +1,129 @@
+additionalProperties:
+  formFields:
+    - default: 9999
+      edit: true
+      envKey: PANEL_APP_PORT_HTTP
+      labelEn: "HTTP Port"
+      labelZh: "HTTP 端口"
+      label:
+        en: "HTTP Port"
+        es-es: "Puerto HTTP"
+        ja: "HTTP ポート"
+        ms: "Port HTTP"
+        pt-br: "Porta HTTP"
+        ru: "HTTP-порт"
+        ko: "HTTP 포트"
+        zh-Hant: "HTTP 埠"
+        zh: "HTTP 端口"
+        tr: "HTTP Bağlantı Noktası"
+      required: true
+      rule: paramPort
+      type: number
+    - default: openai
+      edit: true
+      envKey: HINDSIGHT_API_LLM_PROVIDER
+      labelEn: "LLM Provider"
+      labelZh: "LLM 提供商"
+      label:
+        en: "LLM Provider"
+        es-es: "Proveedor de LLM"
+        ja: "LLM プロバイダー"
+        ms: "Pembekal LLM"
+        pt-br: "Provedor de LLM"
+        ru: "Поставщик LLM"
+        ko: "LLM 공급자"
+        zh-Hant: "LLM 供應商"
+        zh: "LLM 提供商"
+        tr: "LLM Sağlayıcısı"
+      required: true
+      type: text
+    - default: ""
+      edit: true
+      envKey: HINDSIGHT_API_LLM_API_KEY
+      labelEn: "LLM API Key"
+      labelZh: "LLM API 密钥"
+      label:
+        en: "LLM API Key"
+        es-es: "Clave de API del LLM"
+        ja: "LLM APIキー"
+        ms: "Kunci API LLM"
+        pt-br: "Chave de API do LLM"
+        ru: "API-ключ LLM"
+        ko: "LLM API 키"
+        zh-Hant: "LLM API 金鑰"
+        zh: "LLM API 密钥"
+        tr: "LLM API Anahtarı"
+      required: false
+      type: password
+    - default: gpt-6-luna
+      edit: true
+      envKey: HINDSIGHT_API_LLM_MODEL
+      labelEn: "LLM Model"
+      labelZh: "LLM 模型"
+      label:
+        en: "LLM Model"
+        es-es: "Modelo de LLM"
+        ja: "LLM モデル"
+        ms: "Model LLM"
+        pt-br: "Modelo de LLM"
+        ru: "Модель LLM"
+        ko: "LLM 모델"
+        zh-Hant: "LLM 模型"
+        zh: "LLM 模型"
+        tr: "LLM Modeli"
+      required: true
+      type: text
+    - default: ""
+      edit: true
+      envKey: HINDSIGHT_API_LLM_BASE_URL
+      labelEn: "LLM Base URL"
+      labelZh: "LLM Base URL"
+      label:
+        en: "LLM Base URL"
+        es-es: "URL base del LLM"
+        ja: "LLM ベース URL"
+        ms: "URL Asas LLM"
+        pt-br: "URL base do LLM"
+        ru: "Base URL для LLM"
+        ko: "LLM 기본 URL"
+        zh-Hant: "LLM Base URL"
+        zh: "LLM Base URL"
+        tr: "LLM Temel URL'si"
+      required: false
+      type: text
+    - default: hindsight
+      edit: true
+      envKey: HINDSIGHT_API_WORKER_ID
+      labelEn: "Worker ID"
+      labelZh: "Worker ID"
+      label:
+        en: "Worker ID"
+        es-es: "Worker ID"
+        ja: "Worker ID"
+        ms: "Worker ID"
+        pt-br: "Worker ID"
+        ru: "Worker ID"
+        ko: "Worker ID"
+        zh-Hant: "Worker ID"
+        zh: "Worker ID"
+        tr: "Worker ID"
+      required: true
+      type: text
+    - default: pg0
+      edit: true
+      envKey: HINDSIGHT_API_DATABASE_URL
+      labelEn: "Database URL"
+      labelZh: "数据库连接串"
+      label:
+        en: "Database URL"
+        es-es: "URL de la base de datos"
+        ja: "データベース URL"
+        ms: "URL Pangkalan Data"
+        pt-br: "URL do banco de dados"
+        ru: "URL базы данных"
+        ko: "데이터베이스 URL"
+        zh-Hant: "資料庫連線字串"
+        zh: "数据库连接串"
+        tr: "Veritabanı URL'si"
+      required: true
+      type: text

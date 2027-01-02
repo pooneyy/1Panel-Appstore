@@ -1,0 +1,32 @@
+name: Hindsight
+tags:
+  - AI
+title: "开源自托管的智能体长期记忆系统"
+description: "开源自托管的智能体长期记忆系统，支持记忆保留、召回、反思与观察，帮助 AI 智能体随时间持续学习。"
+additionalProperties:
+  key: hindsight
+  name: Hindsight
+  tags:
+    - AI
+  shortDescZh: "开源自托管的智能体长期记忆系统，支持记忆保留、召回、反思与观察，帮助 AI 智能体随时间持续学习。"
+  shortDescEn: "Self-hosted agent memory system that lets AI agents retain, recall, and reflect over long-term memory."
+  description:
+    en: "Self-hosted agent memory system that lets AI agents retain, recall, and reflect over long-term memory, with observations, mental models, and knowledge banks."
+    es-es: "Self-hosted agent memory system that lets AI agents retain, recall, and reflect over long-term memory, with observations, mental models, and knowledge banks."
+    ja: "Self-hosted agent memory system that lets AI agents retain, recall, and reflect over long-term memory, with observations, mental models, and knowledge banks."
+    ms: "Self-hosted agent memory system that lets AI agents retain, recall, and reflect over long-term memory, with observations, mental models, and knowledge banks."
+    pt-br: "Self-hosted agent memory system that lets AI agents retain, recall, and reflect over long-term memory, with observations, mental models, and knowledge banks."
+    ru: "Self-hosted agent memory system that lets AI agents retain, recall, and reflect over long-term memory, with observations, mental models, and knowledge banks."
+    ko: "Self-hosted agent memory system that lets AI agents retain, recall, and reflect over long-term memory, with observations, mental models, and knowledge banks."
+    zh-Hant: "開源自託管的智慧體長期記憶系統，支援記憶保留、召回、反思與觀察，協助 AI 智慧體隨時間持續學習。"
+    zh: "开源自托管的智能体长期记忆系统，支持记忆保留、召回、反思与观察，帮助 AI 智能体随时间持续学习。"
+    tr: "Self-hosted agent memory system that lets AI agents retain, recall, and reflect over long-term memory, with observations, mental models, and knowledge banks."
+  type: website
+  crossVersionUpdate: true
+  limit: 0
+  architectures:
+    - amd64
+    - arm64
+  website: https://hindsight.ai
+  github: https://github.com/hindsightai/hindsight
+  document: https://hindsight.ai/oss/developer/installation
