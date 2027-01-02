@@ -4,18 +4,15 @@ services:
     container_name: ${CONTAINER_NAME}
     restart: always
     stop_grace_period: 75s
-    shm_size: 1g
     networks:
       - 1panel-network
-    volumes:
-      - ./data:/home/hindsight/.pg0
     environment:
       HINDSIGHT_API_LLM_PROVIDER: ${HINDSIGHT_API_LLM_PROVIDER}
       HINDSIGHT_API_LLM_API_KEY: ${HINDSIGHT_API_LLM_API_KEY}
       HINDSIGHT_API_LLM_MODEL: ${HINDSIGHT_API_LLM_MODEL}
       HINDSIGHT_API_LLM_BASE_URL: ${HINDSIGHT_API_LLM_BASE_URL}
       HINDSIGHT_API_WORKER_ID: ${HINDSIGHT_API_WORKER_ID}
-      HINDSIGHT_API_DATABASE_URL: ${HINDSIGHT_API_DATABASE_URL}
+      HINDSIGHT_API_DATABASE_URL: postgresql://${PANEL_DB_USER}:${PANEL_DB_USER_PASSWORD}@${PANEL_DB_HOST}:${PANEL_DB_PORT}/${PANEL_DB_NAME}
       HINDSIGHT_API_BASE_PATH: /hindsight
       HINDSIGHT_CP_DATAPLANE_API_URL: http://localhost:8888
     healthcheck:
