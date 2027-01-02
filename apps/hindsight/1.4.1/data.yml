@@ -105,7 +105,16 @@ additionalProperties:
         - label: "None (disable LLM)"
           value: "none"
       description:
+        en: "Select the LLM provider to use. If you are using a custom LLM provider, select `OpenAI` and specify the Base URL in the LLM Base URL field."
+        es-es: "Seleccione el proveedor de LLM que desea usar. Si utiliza un proveedor de LLM personalizado, seleccione `OpenAI` e indique la URL base en el campo LLM Base URL."
+        ja: "使用する LLM プロバイダーを選択します。カスタム LLM プロバイダーを使用する場合は、`OpenAI` を選択し、LLM Base URL フィールドにベース URL を指定してください。"
+        ms: "Pilih pembekal LLM yang hendak digunakan. Jika anda menggunakan pembekal LLM tersuai, pilih `OpenAI` dan tetapkan Base URL dalam medan LLM Base URL."
+        pt-br: "Selecione o provedor de LLM a ser usado. Se estiver usando um provedor de LLM personalizado, selecione `OpenAI` e informe a URL base no campo LLM Base URL."
+        ru: "Выберите поставщика LLM. Если вы используете пользовательского поставщика LLM, выберите `OpenAI` и укажите базовый URL в поле LLM Base URL."
+        ko: "사용할 LLM 공급자를 선택합니다. 사용자 지정 LLM 공급자를 사용하는 경우 `OpenAI`를 선택하고 LLM Base URL 필드에 Base URL을 지정하세요."
+        zh-Hant: "選擇要使用的 LLM 提供商。如果您使用的是自訂 LLM 提供商，請選擇 `OpenAI`，並在 LLM Base URL 欄位中指定 Base URL。"
         zh: "选择要使用的 LLM 提供商。如果您使用的是自定义 LLM 提供商，请选择 `OpenAI`，并在 LLM Base URL 字段中指定 Base URL。"
+        tr: "Kullanılacak LLM sağlayıcısını seçin. Özel bir LLM sağlayıcısı kullanıyorsanız `OpenAI` seçeneğini seçin ve LLM Base URL alanında Base URL'yi belirtin."
     - default: ""
       edit: true
       envKey: HINDSIGHT_API_LLM_API_KEY
