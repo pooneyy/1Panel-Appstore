@@ -104,6 +104,8 @@ additionalProperties:
           value: "mock"
         - label: "None (disable LLM)"
           value: "none"
+      description:
+        zh: "选择要使用的 LLM 提供商。如果您使用的是自定义 LLM 提供商，请选择 `OpenAI`，并在 LLM Base URL 字段中指定 Base URL。"
     - default: ""
       edit: true
       envKey: HINDSIGHT_API_LLM_API_KEY
