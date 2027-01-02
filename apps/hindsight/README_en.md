@@ -6,7 +6,7 @@
 
 - **Long-Term Memory Engine**: Supports retain, recall, and reflect operations, along with observations, mental models, and memory banks.
 - **Fact Extraction and Entity Resolution**: Automatically extracts facts from conversations and documents, resolves entities, and maintains temporal relationships.
-- **25+ LLM Providers**: Works with hosted and local models including OpenAI, Anthropic, Gemini, DeepSeek, Groq, Ollama, and LM Studio.
+- **LLM Providers**: Works with hosted and local models including OpenAI, Anthropic, Gemini, DeepSeek, Groq, Ollama, and LM Studio.
 - **Web Console and API**: Includes a built-in Control Plane web console and REST API, both exposed through a single HTTP port via the bundled Nginx gateway: the console is served at `/` and the API under `/hindsight`.
 - **Rich Integrations**: Provides multi-language SDKs, an MCP server, and integrations for popular agent frameworks.
 

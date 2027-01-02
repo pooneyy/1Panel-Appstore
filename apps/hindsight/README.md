@@ -6,7 +6,7 @@
 
 - **长期记忆引擎**：支持 retain / recall / reflect 记忆操作，以及观察（observations）、心智模型（mental models）与记忆库（memory banks）。
 - **事实提取与实体解析**：自动从对话与文档中提取事实、解析实体并维护时间关系。
-- **25+ LLM 提供商**：支持 OpenAI、Anthropic、Gemini、DeepSeek、Groq、Ollama、LM Studio 等云端与本地模型。
+- **LLM 提供商**：支持 OpenAI、Anthropic、Gemini、DeepSeek、Groq、Ollama、LM Studio 等云端与本地模型。
 - **Web 控制台与 API**：内置 Control Plane 管理界面与 REST API，通过 Nginx 网关在单一 HTTP 端口上提供：Web 控制台位于根路径 `/`，REST API 位于 `/hindsight` 子路径。
 - **丰富集成**：提供多语言 SDK、MCP Server 以及主流智能体框架的集成。
 
