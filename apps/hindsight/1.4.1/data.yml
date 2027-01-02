@@ -131,6 +131,8 @@ additionalProperties:
         zh-Hant: "LLM Base URL"
         zh: "LLM Base URL"
         tr: "LLM Temel URL'si"
+      description:
+        zh: 留空将使用 LLM 提供商默认的 Base URL
       required: false
       type: text
     - default: ""
